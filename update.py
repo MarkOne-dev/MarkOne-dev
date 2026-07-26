@@ -45,7 +45,7 @@ info_updates = {
     r'<text x="1132" y="24" class="scan-label">SCANNING</text>': r'<text x="1102" y="24" class="scan-label">SCANNING</text>',
     
     # Simple keys (Aligned at Column 26)
-    r'class="key">Subject</tspan><tspan class="cc">.*?<\/tspan><tspan class="value">.*?<\/tspan>': r'class="key">Subject</tspan><tspan class="cc">: ............. </tspan><tspan class="value">Aldo Jeanfranco Machacca Soto</tspan>',
+    r'class="key">Subject</tspan><tspan class="cc">.*?<\/tspan><tspan class="value">.*?<\/tspan>': r'class="key">Subject</tspan><tspan class="cc">: ............. </tspan><tspan class="value">Aldo Machacca</tspan>',
     r'class="key">Role</tspan><tspan class="cc">.*?<\/tspan><tspan class="value">.*?<\/tspan>': r'class="key">Role</tspan><tspan class="cc">: ................ </tspan><tspan class="value">Backend Developer</tspan>',
     r'class="key">Origin</tspan><tspan class="cc">.*?<\/tspan><tspan class="value">.*?<\/tspan>': r'class="key">Origin</tspan><tspan class="cc">: .............. </tspan><tspan class="value">Lima, Perú</tspan>',
     r'class="key">Education</tspan><tspan class="cc">.*?<\/tspan><tspan class="value">.*?<\/tspan>': r'class="key">Education</tspan><tspan class="cc">: ........... </tspan><tspan class="value">Software Engineering Student (UPC)</tspan>',

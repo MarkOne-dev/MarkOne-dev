@@ -1,9 +1,9 @@
-# { <img src="https://github.com/MarkOne-dev.png" width="38" style="border-radius:50%" align="center"> } Hola, mi nombre es Aldo Jeanfranco Machacca Soto 👋
+# { <img src="https://github.com/MarkOne-dev.png" width="38" style="border-radius:50%" align="center"> } Hola, mi nombre es Aldo Machacca - (MarkOne-dev) 👋
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="light.svg">
-  <img alt="Aldo Jeanfranco Machacca Soto" src="dark.svg" width="100%">
+  <img alt="Aldo Machacca" src="dark.svg" width="100%">
 </picture>
 
 ## Professional Profile

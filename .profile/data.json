@@ -1,0 +1,421 @@
+{
+ "key": "610dc031",
+ "stars": 3,
+ "contributions": 5240,
+ "repos": 23,
+ "followers": 3,
+ "languages": [
+  [
+   "Java",
+   1295254
+  ],
+  [
+   "C#",
+   1197562
+  ],
+  [
+   "TypeScript",
+   659165
+  ],
+  [
+   "Rust",
+   648579
+  ],
+  [
+   "Go",
+   451611
+  ],
+  [
+   "HTML",
+   86303
+  ],
+  [
+   "Dart",
+   39656
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 70,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 178,
+    "day": 30,
+    "today": false
+   },
+   {
+    "c": 25,
+    "day": 1,
+    "today": false
+   },
+   {
+    "c": 13,
+    "day": 2,
+    "today": false
+   },
+   {
+    "c": 64,
+    "day": 3,
+    "today": false
+   },
+   {
+    "c": 141,
+    "day": 4,
+    "today": false
+   },
+   {
+    "c": 183,
+    "day": 5,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 27,
+    "day": 6,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 12,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 178,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 16,
+    "day": 14,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 2,
+  "longest": 14
+ },
+ "pins": [
+  {
+   "name": "pkt-git",
+   "url": "https://github.com/MarkOne-dev/pkt-git",
+   "text": "Git-native version control for Cisco Packet Tracer (.pkt). Unpacks binary topologies into diffable XML and per-device Cisco IOS configs for safe team branching, PRs, and automatic rebuilds. Single Go binary.",
+   "fork": false,
+   "stars": 2,
+   "language": "Go",
+   "topics": []
+  },
+  {
+   "name": "hyprfm",
+   "url": "https://github.com/MarkOne-dev/hyprfm",
+   "text": "A lightweight Qt6/QML file manager for Hyprland",
+   "fork": true,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "SyncroInput",
+   "url": "https://github.com/MarkOne-dev/SyncroInput",
+   "text": "Ultra-low-latency peer-to-peer software KVM for Linux using evdev, uinput, encrypted hybrid TCP/UDP, LAN radar, and GPUI.",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": [
+    "evdev",
+    "gpui",
+    "kvm",
+    "linux",
+    "peer-to-peer",
+    "rust",
+    "software-kvm",
+    "uinput",
+    "wayland",
+    "x11"
+   ]
+  },
+  {
+   "name": "erp-integration-hub",
+   "url": "https://github.com/fork-devs/erp-integration-hub",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "erp-work-order-service",
+   "url": "https://github.com/fork-devs/erp-work-order-service",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "mobile-application-DriveOS",
+   "url": "https://github.com/fork-devs/mobile-application-DriveOS",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Dart",
+   "topics": []
+  }
+ ],
+ "all": [
+  {
+   "name": "pkt-git",
+   "url": "https://github.com/MarkOne-dev/pkt-git",
+   "text": "Git-native version control for Cisco Packet Tracer (.pkt). Unpacks binary topologies into diffable XML and per-device Cisco IOS configs for safe team branching, PRs, and automatic rebuilds. Single Go binary.",
+   "fork": false,
+   "stars": 2,
+   "language": "Go",
+   "topics": []
+  },
+  {
+   "name": "NiriKeys",
+   "url": "https://github.com/MarkOne-dev/NiriKeys",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "SyncroInput",
+   "url": "https://github.com/MarkOne-dev/SyncroInput",
+   "text": "Ultra-low-latency peer-to-peer software KVM for Linux using evdev, uinput, encrypted hybrid TCP/UDP, LAN radar, and GPUI.",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": [
+    "evdev",
+    "gpui",
+    "kvm",
+    "linux",
+    "peer-to-peer",
+    "rust",
+    "software-kvm",
+    "uinput",
+    "wayland",
+    "x11"
+   ]
+  },
+  {
+   "name": "upc-pre-202620-1acc0238-eb-u202419485",
+   "url": "https://github.com/MarkOne-dev/upc-pre-202620-1acc0238-eb-u202419485",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Dart",
+   "topics": []
+  },
+  {
+   "name": "PRUEBA-PKT",
+   "url": "https://github.com/MarkOne-dev/PRUEBA-PKT",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "redragon-drive",
+   "url": "https://github.com/MarkOne-dev/redragon-drive",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "C#",
+   "topics": []
+  },
+  {
+   "name": "hyprfm",
+   "url": "https://github.com/MarkOne-dev/hyprfm",
+   "text": "A lightweight Qt6/QML file manager for Hyprland",
+   "fork": true,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "project-mobiles",
+   "url": "https://github.com/MarkOne-dev/project-mobiles",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "factos",
+   "url": "https://github.com/MarkOne-dev/factos",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "MarkOne-dev",
+   "url": "https://github.com/MarkOne-dev/MarkOne-dev",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "sistema-tareas",
+   "url": "https://github.com/MarkOne-dev/sistema-tareas",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "connet-gourmet-webapp",
+   "url": "https://github.com/MarkOne-dev/connet-gourmet-webapp",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "catch-up-plataform",
+   "url": "https://github.com/MarkOne-dev/catch-up-plataform",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "facthub-service",
+   "url": "https://github.com/MarkOne-dev/facthub-service",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "BoutiqueGourmet",
+   "url": "https://github.com/MarkOne-dev/BoutiqueGourmet",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "Web-Application",
+   "url": "https://github.com/MarkOne-dev/Web-Application",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "AldoDev20",
+   "url": "https://github.com/MarkOne-dev/AldoDev20",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "hello-angular-developer",
+   "url": "https://github.com/MarkOne-dev/hello-angular-developer",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "typescript-review",
+   "url": "https://github.com/MarkOne-dev/typescript-review",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "FinanceFlow-Frontend",
+   "url": "https://github.com/MarkOne-dev/FinanceFlow-Frontend",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "web-expo",
+   "url": "https://github.com/MarkOne-dev/web-expo",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "PriceLima-Frontend_v3",
+   "url": "https://github.com/MarkOne-dev/PriceLima-Frontend_v3",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "PriceLima-Backend-",
+   "url": "https://github.com/MarkOne-dev/PriceLima-Backend-",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  }
+ ]
+}

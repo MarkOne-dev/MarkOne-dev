@@ -1,7 +1,7 @@
 {
- "key": "6d848049",
+ "key": "1568a34d",
  "stars": 3,
- "contributions": 5273,
+ "contributions": 5291,
  "repos": 24,
  "followers": 3,
  "languages": [
@@ -14,24 +14,24 @@
    1197562
   ],
   [
-   "Rust",
-   680819
+   "TypeScript",
+   662102
   ],
   [
-   "TypeScript",
-   659165
+   "Rust",
+   653196
   ],
   [
    "Go",
    451611
   ],
   [
-   "HTML",
-   90988
+   "Typst",
+   142320
   ],
   [
-   "Dart",
-   39656
+   "TeX",
+   114398
   ]
  ],
  "days": [
@@ -136,7 +136,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 18,
     "day": 18,
     "today": true
    },
@@ -144,7 +144,7 @@
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 14
  },
  "pins": [
@@ -239,7 +239,7 @@
    "text": "",
    "fork": false,
    "stars": 0,
-   "language": "Rust",
+   "language": "Typst",
    "topics": []
   },
   {

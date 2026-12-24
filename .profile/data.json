@@ -1,14 +1,10 @@
 {
- "key": "f6d66f1a",
+ "key": "abaeab51",
  "stars": 3,
- "contributions": 6046,
- "repos": 27,
+ "contributions": 6054,
+ "repos": 24,
  "followers": 3,
  "languages": [
-  [
-   "Rust",
-   3499956
-  ],
   [
    "Java",
    1295254
@@ -19,19 +15,23 @@
   ],
   [
    "TypeScript",
-   662102
+   659165
+  ],
+  [
+   "Rust",
+   653196
   ],
   [
    "Go",
    451611
   ],
   [
-   "Typst",
-   142320
+   "HTML",
+   86303
   ],
   [
-   "TeX",
-   114398
+   "Dart",
+   39656
   ]
  ],
  "days": [
@@ -94,7 +94,7 @@
     "today": false
    },
    {
-    "c": 113,
+    "c": 112,
     "day": 17,
     "today": false
    },
@@ -111,7 +111,7 @@
   ],
   [
    {
-    "c": 118,
+    "c": 116,
     "day": 20,
     "today": false
    },
@@ -126,11 +126,15 @@
     "today": false
    },
    {
-    "c": 36,
+    "c": 47,
     "day": 23,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 24,
     "today": true
    },
-   null,
    null,
    null
   ]
@@ -232,33 +236,6 @@
    "fork": true,
    "stars": 0,
    "language": "Rust",
-   "topics": []
-  },
-  {
-   "name": "folio",
-   "url": "https://github.com/MarkOne-dev/folio",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "Rust",
-   "topics": []
-  },
-  {
-   "name": "folio-skills",
-   "url": "https://github.com/MarkOne-dev/folio-skills",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": null,
-   "topics": []
-  },
-  {
-   "name": "folio-designs",
-   "url": "https://github.com/MarkOne-dev/folio-designs",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "Typst",
    "topics": []
   },
   {
